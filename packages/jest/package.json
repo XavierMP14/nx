@@ -45,7 +45,7 @@
     "jest-config": "^29.4.1",
     "jest-resolve": "^29.4.1",
     "jest-util": "^29.4.1",
-    "minimatch": "9.0.3",
+    "minimatch": "11.0.10",
     "resolve.exports": "1.1.0",
     "semver": "^7.5.3",
     "tslib": "^2.3.0",
