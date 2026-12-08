@@ -57,7 +57,7 @@
     "jest-diff": "^29.4.1",
     "jsonc-parser": "3.2.0",
     "lines-and-columns": "2.0.3",
-    "minimatch": "9.0.3",
+    "minimatch": "11.0.10",
     "npm-run-path": "^4.0.1",
     "open": "^8.4.0",
     "semver": "^7.5.3",
