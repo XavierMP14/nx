@@ -41,7 +41,7 @@
     "@nx/vite": "file:../vite",
     "@nx/js": "file:../js",
     "tslib": "^2.3.0",
-    "minimatch": "9.0.3"
+    "minimatch": "11.0.10"
   },
   "peerDependencies": {
     "@playwright/test": "^1.36.0"
